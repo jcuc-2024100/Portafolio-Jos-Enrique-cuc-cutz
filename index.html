@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>José Enrique Cuc Cutz — Portafolio</title>
+<meta name="description" content="Portafolio de José Enrique Cuc Cutz, estudiante de Perito en Computación en KINAL. Desarrollo web con HTML5, CSS3, JavaScript, Java y SQL.">
+<meta property="og:title" content="José Enrique Cuc Cutz — Portafolio">
+<meta property="og:description" content="Estudiante de Perito en Computación en KINAL. Desarrollo web con HTML5, CSS3, JavaScript, Java y SQL.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/Jose.jpg">
+<link rel="icon" type="image/jpeg" href="img/Jose.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-glow"></div>
+<div class="bg-symbols" id="bgSymbols" aria-hidden="true"></div>
+
+<div class="bg-terminal" aria-hidden="true">
+  <div class="bg-terminal-bar">
+    <span class="bg-terminal-dot"></span>
+    <span class="bg-terminal-dot"></span>
+    <span class="bg-terminal-dot"></span>
+  </div>
+  <div class="bg-terminal-body">
+    <span class="bg-terminal-prompt">$</span>
+    <span id="terminalText"></span><span class="bg-terminal-cursor">▍</span>
+  </div>
+</div>
+
+<header class="navbar" id="navbar">
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="nav-inner">
+    <a href="#inicio" class="logo">JE<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#conoceme" class="nav-link">Conóceme más a mí</a>
+      <a href="#stack" class="nav-link">Stack</a>
+      <a href="#habilidades" class="nav-link">Habilidades</a>
+      <a href="#contacto" class="nav-link">Contáctame</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <p class="eyebrow hero-anim" style="animation-delay: 0.05s;">Estudiante de Informática</p>
+      <h1 class="hero-title hero-anim" style="animation-delay: 0.15s;">Construyo interfaces con <span class="accent">precisión</span> y propósito.</h1>
+      <p class="hero-subtitle hero-anim" style="animation-delay: 0.3s;">Desarrollo web enfocado en experiencias limpias, rápidas y bien pensadas — desde la lógica del backend hasta el último píxel de la interfaz.</p>
+      <div class="hero-actions hero-anim" style="animation-delay: 0.45s;">
+        <a href="#contacto" class="btn btn-primary magnetic">Hablemos</a>
+        <a href="#stack" class="btn btn-ghost magnetic">Ver stack</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Desplázate</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="section" id="conoceme">
+    <span class="section-number" aria-hidden="true">01</span>
+    <div class="section-blob blob-top-right"></div>
+    <div class="section-inner about-grid">
+      <div class="section-head">
+        <p class="eyebrow">01 — Sobre mí</p>
+        <h2 class="section-title">Conóceme más a mí</h2>
+      </div>
+
+      <div class="about-photo-wrap">
+        <div class="about-photo glass">
+          <img src="img/Jose.jpg" alt="Foto de perfil" id="profilePhoto">
+        </div>
+      </div>
+
+      <div class="about-text glass">
+        <p>
+          Hola, mi nombre es <strong>José Enrique Cutz</strong>. Soy estudiante de Perito en Computación en el Centro Educativo Técnico Laboral KINAL, ubicado en Guatemala. Nací en Quetzaltenango, Xela, pero desde hace varios años vivo en la Ciudad de Guatemala.
+        </p>
+        <p>
+          Durante mis estudios en KINAL he aprendido diferentes áreas relacionadas con la informática y la tecnología, desarrollando conocimientos en programación, bases de datos, desarrollo de aplicaciones y resolución de problemas. También he aprendido la importancia de ser responsable, disciplinado y trabajar en equipo.
+        </p>
+        <p>
+          Me considero una persona con ganas de seguir aprendiendo y superándome cada día. Mi objetivo es graduarme de Perito en Computación y continuar mis estudios universitarios para prepararme profesionalmente y alcanzar mis metas.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num" data-count-to="3" data-suffix="+">0+</span>
+            <span class="stat-label">años programando</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count-to="100" data-suffix="+">0+</span>
+            <span class="stat-label">Compromiso y Responsabilidad</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count-to="100" data-suffix="%">0%</span>
+            <span class="stat-label">enfocado en el detalle</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stack">
+    <span class="section-number" aria-hidden="true">02</span>
+    <div class="section-blob blob-top-left"></div>
+    <div class="section-inner">
+      <div class="section-head center">
+        <p class="eyebrow">02 — Herramientas</p>
+        <h2 class="section-title">Stack</h2>
+        <p class="section-desc">Las tecnologías con las que construyo, pienso y resuelvo problemas todos los días.</p>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-card glass">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M4 3l1.5 17L12 22l6.5-2L20 3H4z"></path>
+              <path d="M8 7h8l-.4 5H8.5"></path>
+              <path d="M8.7 14l.3 3.2 3 .9 3-.9.3-3.4"></path>
+            </svg>
+          </div>
+          <h3>HTML5</h3>
+          <p>Estructura semántica y accesible como base de toda interfaz.</p>
+          <div class="stack-bar-track"><div class="stack-bar-fill" data-percent="60"></div></div>
+          <div class="stack-bar-label"><span>Nivel</span><span class="stack-bar-percent">60%</span></div>
+        </div>
+
+        <div class="stack-card glass">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M4 3l1.5 17L12 22l6.5-2L20 3H4z"></path>
+              <path d="M16.5 8H8l.3 3.5h7.9L15.8 16 12 17.2 8.3 16l-.2-2.5"></path>
+            </svg>
+          </div>
+          <h3>CSS3</h3>
+          <p>Diseño visual, animaciones y responsividad hasta el último detalle.</p>
+          <div class="stack-bar-track"><div class="stack-bar-fill" data-percent="65"></div></div>
+          <div class="stack-bar-label"><span>Nivel</span><span class="stack-bar-percent">65%</span></div>
+        </div>
+
+        <div class="stack-card glass">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <path d="M8 13v3.5a2 2 0 1 1-4 0"></path>
+              <path d="M14 8v6.5a2.5 2.5 0 0 1-5 0"></path>
+            </svg>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Lógica, interactividad y comportamiento dinámico en el navegador.</p>
+          <div class="stack-bar-track"><div class="stack-bar-fill" data-percent="40"></div></div>
+          <div class="stack-bar-label"><span>Nivel</span><span class="stack-bar-percent">40%</span></div>
+        </div>
+
+        <div class="stack-card glass">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M9 4v6c0 1-2 2-2 4s3 2 3 4"></path>
+              <path d="M15 4v6c0 1 2 2 2 4s-3 2-3 4"></path>
+              <path d="M7 19c1.5 1 3 1.4 5 1.4S15.5 20 17 19"></path>
+            </svg>
+          </div>
+          <h3>Java</h3>
+          <p>Programación orientada a objetos y lógica de backend robusta.</p>
+          <div class="stack-bar-track"><div class="stack-bar-fill" data-percent="40"></div></div>
+          <div class="stack-bar-label"><span>Nivel</span><span class="stack-bar-percent">40%</span></div>
+        </div>
+
+        <div class="stack-card glass">
+          <div class="stack-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <ellipse cx="12" cy="6" rx="8" ry="3"></ellipse>
+              <path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"></path>
+              <path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"></path>
+            </svg>
+          </div>
+          <h3>SQL</h3>
+          <p>Modelado y consulta de bases de datos relacionales.</p>
+          <div class="stack-bar-track"><div class="stack-bar-fill" data-percent="45"></div></div>
+          <div class="stack-bar-label"><span>Nivel</span><span class="stack-bar-percent">45%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="habilidades">
+    <span class="section-number" aria-hidden="true">03</span>
+    <div class="section-blob blob-top-right"></div>
+    <div class="section-inner">
+      <div class="section-head center">
+        <p class="eyebrow">03 — Fortalezas</p>
+        <h2 class="section-title">Habilidades</h2>
+        <p class="section-desc">Capacidades que aplico en cada proyecto, técnico y humano por igual.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card glass">
+          <span class="skill-num">01</span>
+          <h3>Resolución Analítica</h3>
+          <p>Capacidad para descomponer problemas complejos en soluciones simples, medibles y escalables.</p>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-num">02</span>
+          <h3>Diseño Responsivo Nativo</h3>
+          <p>Interfaces pensadas desde el inicio para adaptarse a cualquier dispositivo, sin parches posteriores.</p>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-num">03</span>
+          <h3>Adaptabilidad Tecnológica</h3>
+          <p>Aprendizaje rápido de nuevas herramientas y lenguajes según las exigencias de cada proyecto.</p>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-num">04</span>
+          <h3>Obsesión por el Detalle UI</h3>
+          <p>Atención milimétrica a espaciados, tipografía y microinteracciones que elevan la experiencia.</p>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-num">05</span>
+          <h3>Pensamiento Estructurado</h3>
+          <p>Organización de código y arquitectura limpia que facilita el mantenimiento a largo plazo.</p>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-num">06</span>
+          <h3>Comunicación Técnica Clara</h3>
+          <p>Traducción de conceptos complejos en explicaciones simples para equipos y usuarios.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contacto">
+    <span class="section-number" aria-hidden="true">04</span>
+    <div class="section-blob blob-top-left"></div>
+    <div class="section-inner">
+      <div class="section-head center">
+        <p class="eyebrow">04 — Conexión</p>
+        <h2 class="section-title">Contáctame</h2>
+        <p class="section-desc">¿Tienes un proyecto en mente o quieres conversar? Estos son mis canales.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:tunombre@correo.com" class="contact-card glass">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="M3 7l9 6 9-6"></path>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <h3>Correo electrónico</h3>
+            <p>kikecuc20@gmail.com</p>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/josé-enrique-cuc-cutz-982069425" target="_blank" rel="noopener" class="contact-card glass">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <path d="M8 11v5M8 8v.01M12 16v-3.5a1.8 1.8 0 0 1 3.5 0V16M12 12.5V16"></path>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <h3>LinkedIn</h3>
+            <p>/in/josé-enrique-cuc-cutz</p>
+          </div>
+        </a>
+
+        <a href="https://github.com/tu-usuario" target="_blank" rel="noopener" class="contact-card glass">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 2a10 10 0 0 0-3.16 19.5c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.4 9.4 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"></path>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <h3>GitHub</h3>
+            <p>jcuc-2024100</p>
+          </div>
+        </a>
+
+        <div class="contact-card glass no-hover">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"></path>
+              <circle cx="12" cy="10" r="2.5"></circle>
+            </svg>
+          </div>
+          <div class="contact-info">
+            <h3>Ubicación</h3>
+            <p>Guatemala, San Miguel Petapa</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> José Enrique Cuc Cutz. Todos los derechos reservados.</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M12 19V5M5 12l7-7 7 7"></path>
+  </svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
